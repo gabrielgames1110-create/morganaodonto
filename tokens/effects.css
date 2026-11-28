@@ -1,0 +1,27 @@
+/* Morgana Odonto — radius, elevation, motion, focus. */
+:root {
+  --radius-sm: 0.375rem;   /* 6 */
+  --radius-md: 0.75rem;    /* 12 — campos e botões */
+  --radius-lg: 1.25rem;    /* 20 — cards */
+  --radius-xl: 1.75rem;    /* 28 — fotos grandes e painéis */
+  --radius-pill: 999px;    /* badges e botões circulares */
+  --radius-input: var(--radius-md);
+  --radius-button: var(--radius-md);
+  --radius-card: var(--radius-lg);
+  --radius-dialog: 1.5rem; /* 24 */
+
+  --shadow-card: 0 4px 18px rgba(57, 7, 18, 0.06);
+  --shadow-dropdown: 0 8px 28px rgba(57, 7, 18, 0.11);
+  --shadow-floating: 0 14px 36px rgba(57, 7, 18, 0.13);
+
+  --duration-fast: 160ms;
+  --duration-base: 240ms;
+  --ease-standard: ease;
+  --ease-out: cubic-bezier(0.2, 0.7, 0.2, 1);
+
+  --focus-ring-width: 3px;
+  --focus-ring-offset: 3px;
+  --focus-ring: var(--focus-ring-width) solid var(--color-focus);
+  --focus-ring-field: 0 0 0 3px color-mix(in srgb, var(--color-focus) 35%, transparent);
+  --focus-ring-field-error: 0 0 0 3px color-mix(in srgb, var(--color-error) 22%, transparent);
+}

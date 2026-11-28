@@ -1,0 +1,81 @@
+/* Morgana Odonto — color tokens.
+   Vinho #390712 and sálvia #8D9065 are sampled from the logo (assets/logo/).
+   Sálvia is too light for white text (3.2:1), so it stays in the symbol, large shapes
+   and title highlights; actions, headings and dark bands use vinho.
+   Components consume the semantic aliases only. */
+:root {
+  /* Vinho — base */
+  --wine-900: #250309;   /* Pressionado */
+  --wine-800: #390712;   /* Vinho da logo — ações, títulos, faixas (17:1 com branco) */
+  --wine-700: #561A2A;   /* Hover */
+  --wine-100: #F4EAEB;   /* Vinho muito claro — seleção de texto */
+
+  /* Sálvia — base */
+  --sage-700: #5C5F3C;   /* Texto em sálvia sobre branco ou areia (6.6:1) */
+  --sage-600: #747850;   /* Destaque de título, estrelas e marcas sobre branco (4.6:1) */
+  --sage-500: #8D9065;   /* Sálvia da logo — símbolo e formas grandes (3.2:1 no branco) */
+  --sage-300: #B5B795;   /* Ícones e rótulos sobre vinho (8.4:1) */
+  --sage-100: #ECEDE2;   /* Sálvia clara — blocos, selos, fundos de ícone */
+  --sage-50: #F5F6EF;    /* Sálvia muito clara — hover e campos */
+
+  /* Neutros quentes */
+  --neutral-0: #FFFFFF;    /* Branco */
+  --neutral-50: #F7F4EF;   /* Areia — fundo alternado */
+  --neutral-200: #E8E2DA;  /* Borda */
+  --neutral-400: #B4ACA6;  /* Desabilitado/decorativo, nunca texto */
+  --neutral-500: #8C8285;  /* Placeholders, ícones neutros */
+  --neutral-600: #655A5D;  /* Texto secundário (6.6:1 no branco, 6.0:1 na areia) */
+  --neutral-800: #2E2326;  /* Grafite — corpo de texto */
+  --neutral-900: #1F1517;  /* Texto forte */
+
+  /* Feedback — base */
+  --green-600: #168653;    /* Sucesso */
+  --red-500: #D9364F;      /* Erro */
+  --amber-500: #D99024;    /* Aviso */
+  --amber-800: #8F5B12;    /* Aviso em texto (AA) */
+
+  /* Semantic — brand */
+  --color-brand: var(--sage-500);
+  --color-primary: var(--wine-800);
+  --color-primary-hover: var(--wine-700);
+  --color-primary-active: var(--wine-900);
+  --color-primary-soft: var(--sage-100);
+  --color-primary-subtle: var(--sage-50);
+  --color-primary-strong: var(--wine-800);
+  --color-ink: var(--wine-800);
+  --color-on-primary: var(--neutral-0);
+  --color-accent: var(--sage-500);
+  --color-accent-on-primary: var(--sage-300);
+  --color-accent-mark: var(--sage-600);
+  --color-accent-strong: var(--sage-700);
+  --color-accent-soft: var(--sage-100);
+  --color-highlight: var(--sage-600);
+  --color-eyebrow: var(--sage-700);
+
+  /* Semantic — surfaces & text */
+  --color-white: var(--neutral-0);
+  --color-bg: var(--neutral-0);
+  --color-bg-soft: var(--neutral-50);
+  --color-surface: var(--neutral-0);
+  --color-surface-form: var(--sage-50);
+  --color-border: var(--neutral-200);
+  --color-border-strong: var(--neutral-400);
+  --color-divider: var(--neutral-200);
+  --color-heading: var(--wine-800);
+  --color-text: var(--neutral-900);
+  --color-text-body: var(--neutral-800);
+  --color-text-secondary: var(--neutral-600);
+  --color-text-muted: var(--neutral-400);
+  --color-placeholder: var(--neutral-500);
+  --color-icon: var(--wine-800);
+  --color-overlay: rgb(37 3 9 / 0.6);
+  --color-selection: var(--wine-100);
+
+  /* Semantic — feedback */
+  --color-success: var(--green-600);
+  --color-success-soft: color-mix(in srgb, var(--green-600) 12%, var(--neutral-0));
+  --color-error: var(--red-500);
+  --color-warning: var(--amber-500);
+  --color-warning-strong: var(--amber-800);
+  --color-focus: var(--sage-700);
+}
