@@ -26,12 +26,15 @@
 .motion-on .about__frame > img { scale: 1.1; will-change: translate, scale; }
 .motion-on .about__media::before { translate: 0 var(--block-shift, 0px); }
 
-/* Traveling symbol — under the sticky header (z 20), over the content. The ring starts in the hero's areia
-   and turns white once it leaves; the shadow follows the flight; both fade as it lands in the footer logo. */
+/* Traveling symbol — under the sticky header (z 20), over the content. It leaves the hero photo in its areia ring,
+   flies bare with a soft shadow, sits in each eyebrow's slot and fades into the footer logo. */
 .has-traveler .hero__mark { visibility: hidden; }
 .mark-traveler { --ring: 0; --lift: 0; --merge: 0; position: fixed; top: 0; left: 0; z-index: 15; padding: 8px; opacity: 0; pointer-events: none; will-change: transform, opacity; }
-.mark-traveler::before, .mark-traveler::after { content: ""; position: absolute; inset: 0; border-radius: 30px; }
-.mark-traveler::before { z-index: -1; background: color-mix(in srgb, var(--color-white) calc(var(--ring) * 100%), var(--color-bg-soft)); opacity: calc(1 - var(--merge)); }
-.mark-traveler::after { z-index: -2; box-shadow: var(--shadow-floating); opacity: calc(var(--lift) * (1 - var(--merge))); }
-.mark-traveler img { display: block; height: auto; }
+.mark-traveler::before { content: ""; position: absolute; z-index: -1; inset: 0; border-radius: 30px; background: var(--color-bg-soft); opacity: var(--ring); }
+.mark-traveler img { display: block; height: auto; filter: drop-shadow(0 calc(var(--lift) * 10px) calc(var(--lift) * 14px) rgb(57 7 18 / calc(var(--lift) * 0.22 * (1 - var(--merge))))); }
 .mark-trail { position: fixed; top: 0; left: 0; z-index: 14; width: 100%; height: 100%; pointer-events: none; }
+
+/* Dock slots — a dashed sálvia ring before each section eyebrow; the symbol settles into it. */
+.has-traveler [data-dock] { display: flex; align-items: center; gap: 12px; }
+.has-traveler [data-dock]::before { content: ""; flex: 0 0 auto; width: 30px; height: 30px; border: 1.5px dashed color-mix(in srgb, var(--color-brand) 70%, transparent); border-radius: 50%; transition: scale 0.4s var(--ease-out), opacity 0.3s ease; }
+.has-traveler [data-dock].is-docked::before { scale: 1.35; opacity: 0; }
